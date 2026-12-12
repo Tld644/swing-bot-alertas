@@ -1,5 +1,5 @@
 {
- "fecha_utc": "2026-12-11",
+ "fecha_utc": "2026-12-12",
  "criterio": {
   "top": 200,
   "volumen_minimo": 5000000,
@@ -17,7 +17,7 @@
    "nombre": "Bitcoin",
    "simbolo": "BTCUSDT",
    "fuente": "binance",
-   "volumen_30d": 41421605316
+   "volumen_30d": 41404394888
   },
   {
    "puesto": 2,
@@ -25,7 +25,7 @@
    "nombre": "Ethereum",
    "simbolo": "ETHUSDT",
    "fuente": "binance",
-   "volumen_30d": 14307220982
+   "volumen_30d": 14232651200
   },
   {
    "puesto": 5,
@@ -33,7 +33,7 @@
    "nombre": "BNB",
    "simbolo": "BNBUSDT",
    "fuente": "binance",
-   "volumen_30d": 833774462
+   "volumen_30d": 833337998
   },
   {
    "puesto": 6,
@@ -41,7 +41,7 @@
    "nombre": "XRP",
    "simbolo": "XRPUSDT",
    "fuente": "binance",
-   "volumen_30d": 1967494941
+   "volumen_30d": 1955508303
   },
   {
    "puesto": 7,
@@ -49,7 +49,7 @@
    "nombre": "Solana",
    "simbolo": "SOLUSDT",
    "fuente": "binance",
-   "volumen_30d": 3466364292
+   "volumen_30d": 3503191588
   },
   {
    "puesto": 9,
@@ -57,7 +57,7 @@
    "nombre": "TRON",
    "simbolo": "TRXUSDT",
    "fuente": "binance",
-   "volumen_30d": 349495497
+   "volumen_30d": 355888700
   },
   {
    "puesto": 10,
@@ -65,7 +65,7 @@
    "nombre": "Hyperliquid",
    "simbolo": "HYPEUSDT",
    "fuente": "binance",
-   "volumen_30d": 1113661536
+   "volumen_30d": 1099291243
   },
   {
    "puesto": 11,
@@ -73,7 +73,7 @@
    "nombre": "Zcash",
    "simbolo": "ZECUSDT",
    "fuente": "binance",
-   "volumen_30d": 943983720
+   "volumen_30d": 930557582
   },
   {
    "puesto": 13,
@@ -81,7 +81,7 @@
    "nombre": "Dogecoin",
    "simbolo": "DOGEUSDT",
    "fuente": "binance",
-   "volumen_30d": 549309284
+   "volumen_30d": 545357992
   },
   {
    "puesto": 15,
@@ -89,7 +89,7 @@
    "nombre": "Monero",
    "simbolo": "XMRUSDT",
    "fuente": "bitget",
-   "volumen_30d": 112473030
+   "volumen_30d": 108391002
   },
   {
    "puesto": 17,
@@ -97,7 +97,7 @@
    "nombre": "Chainlink",
    "simbolo": "LINKUSDT",
    "fuente": "binance",
-   "volumen_30d": 269757438
+   "volumen_30d": 268235934
   },
   {
    "puesto": 18,
@@ -105,15 +105,15 @@
    "nombre": "Cardano",
    "simbolo": "ADAUSDT",
    "fuente": "binance",
-   "volumen_30d": 279232431
+   "volumen_30d": 278107207
   },
   {
-   "puesto": 21,
+   "puesto": 20,
    "ticker": "XLM",
    "nombre": "Stellar",
    "simbolo": "XLMUSDT",
    "fuente": "binance",
-   "volumen_30d": 141101142
+   "volumen_30d": 141763431
   },
   {
    "puesto": 22,
@@ -121,7 +121,7 @@
    "nombre": "Bitcoin Cash",
    "simbolo": "BCHUSDT",
    "fuente": "binance",
-   "volumen_30d": 118183124
+   "volumen_30d": 118891860
   },
   {
    "puesto": 23,
@@ -129,55 +129,55 @@
    "nombre": "NEAR Protocol",
    "simbolo": "NEARUSDT",
    "fuente": "binance",
-   "volumen_30d": 632919559
+   "volumen_30d": 626278913
   },
   {
-   "puesto": 26,
+   "puesto": 24,
    "ticker": "LTC",
    "nombre": "Litecoin",
    "simbolo": "LTCUSDT",
    "fuente": "binance",
-   "volumen_30d": 234311853
+   "volumen_30d": 239606094
   },
   {
-   "puesto": 27,
+   "puesto": 28,
    "ticker": "CC",
    "nombre": "Canton",
    "simbolo": "CCUSDT",
    "fuente": "bitget",
-   "volumen_30d": 10859192
+   "volumen_30d": 10700793
   },
   {
-   "puesto": 28,
+   "puesto": 29,
    "ticker": "AVAX",
    "nombre": "Avalanche",
    "simbolo": "AVAXUSDT",
    "fuente": "binance",
-   "volumen_30d": 187197041
+   "volumen_30d": 183835755
   },
   {
-   "puesto": 31,
+   "puesto": 33,
    "ticker": "SUI",
    "nombre": "Sui",
    "simbolo": "SUIUSDT",
    "fuente": "binance",
-   "volumen_30d": 317404707
+   "volumen_30d": 313791973
   },
   {
-   "puesto": 34,
+   "puesto": 35,
    "ticker": "UNI",
    "nombre": "Uniswap",
    "simbolo": "UNIUSDT",
    "fuente": "binance",
-   "volumen_30d": 351627499
+   "volumen_30d": 339394533
   },
   {
-   "puesto": 36,
+   "puesto": 37,
    "ticker": "GRAM",
    "nombre": "Gram (prev. Toncoin)",
    "simbolo": "GRAMUSDT",
    "fuente": "binance",
-   "volumen_30d": 56341077
+   "volumen_30d": 52167611
   },
   {
    "puesto": 39,
@@ -185,15 +185,7 @@
    "nombre": "Hedera",
    "simbolo": "HBARUSDT",
    "fuente": "binance",
-   "volumen_30d": 75628367
-  },
-  {
-   "puesto": 40,
-   "ticker": "BTW",
-   "nombre": "Bitway",
-   "simbolo": "BTWUSDT",
-   "fuente": "bitget",
-   "volumen_30d": 20170436
+   "volumen_30d": 75473981
   },
   {
    "puesto": 41,
@@ -201,23 +193,23 @@
    "nombre": "Shiba Inu",
    "simbolo": "SHIBUSDT",
    "fuente": "binance",
-   "volumen_30d": 51824624
+   "volumen_30d": 51692833
   },
   {
-   "puesto": 43,
+   "puesto": 44,
    "ticker": "TAO",
    "nombre": "Bittensor",
    "simbolo": "TAOUSDT",
    "fuente": "binance",
-   "volumen_30d": 125165727
+   "volumen_30d": 125130433
   },
   {
-   "puesto": 45,
+   "puesto": 46,
    "ticker": "QNT",
    "nombre": "Quant",
    "simbolo": "QNTUSDT",
    "fuente": "binance",
-   "volumen_30d": 55412096
+   "volumen_30d": 54854707
   },
   {
    "puesto": 49,
@@ -225,55 +217,55 @@
    "nombre": "Pepe",
    "simbolo": "PEPEUSDT",
    "fuente": "binance",
-   "volumen_30d": 369485308
+   "volumen_30d": 358020386
   },
   {
    "puesto": 52,
-   "ticker": "AAVE",
-   "nombre": "Aave",
-   "simbolo": "AAVEUSDT",
-   "fuente": "binance",
-   "volumen_30d": 190671698
-  },
-  {
-   "puesto": 55,
    "ticker": "ENA",
    "nombre": "Ethena",
    "simbolo": "ENAUSDT",
    "fuente": "binance",
-   "volumen_30d": 279056770
+   "volumen_30d": 278625510
   },
   {
-   "puesto": 57,
+   "puesto": 53,
+   "ticker": "AAVE",
+   "nombre": "Aave",
+   "simbolo": "AAVEUSDT",
+   "fuente": "binance",
+   "volumen_30d": 189409513
+  },
+  {
+   "puesto": 56,
    "ticker": "PIEVERSE",
    "nombre": "Pieverse",
    "simbolo": "PIEVERSEUSDT",
    "fuente": "bitget",
-   "volumen_30d": 60121900
+   "volumen_30d": 59751477
   },
   {
-   "puesto": 59,
+   "puesto": 58,
    "ticker": "JST",
    "nombre": "JUST",
    "simbolo": "JSTUSDT",
    "fuente": "binance",
-   "volumen_30d": 29601926
+   "volumen_30d": 29470869
   },
   {
-   "puesto": 60,
+   "puesto": 61,
    "ticker": "VVV",
    "nombre": "Venice Token",
    "simbolo": "VVVUSDT",
    "fuente": "bitget",
-   "volumen_30d": 48789921
+   "volumen_30d": 49340743
   },
   {
-   "puesto": 61,
+   "puesto": 62,
    "ticker": "ONDO",
    "nombre": "Ondo",
    "simbolo": "ONDOUSDT",
    "fuente": "binance",
-   "volumen_30d": 89002477
+   "volumen_30d": 87482944
   },
   {
    "puesto": 63,
@@ -281,7 +273,7 @@
    "nombre": "Aster",
    "simbolo": "ASTERUSDT",
    "fuente": "binance",
-   "volumen_30d": 117507192
+   "volumen_30d": 116781997
   },
   {
    "puesto": 64,
@@ -289,7 +281,7 @@
    "nombre": "Sky",
    "simbolo": "SKYUSDT",
    "fuente": "binance",
-   "volumen_30d": 23179207
+   "volumen_30d": 23208943
   },
   {
    "puesto": 65,
@@ -297,7 +289,7 @@
    "nombre": "Polkadot",
    "simbolo": "DOTUSDT",
    "fuente": "binance",
-   "volumen_30d": 84408990
+   "volumen_30d": 84653821
   },
   {
    "puesto": 67,
@@ -305,7 +297,7 @@
    "nombre": "Algorand",
    "simbolo": "ALGOUSDT",
    "fuente": "binance",
-   "volumen_30d": 78761834
+   "volumen_30d": 81243310
   },
   {
    "puesto": 68,
@@ -313,7 +305,7 @@
    "nombre": "Morpho",
    "simbolo": "MORPHOUSDT",
    "fuente": "binance",
-   "volumen_30d": 14903794
+   "volumen_30d": 14817770
   },
   {
    "puesto": 69,
@@ -321,7 +313,7 @@
    "nombre": "Internet Computer",
    "simbolo": "ICPUSDT",
    "fuente": "binance",
-   "volumen_30d": 43525437
+   "volumen_30d": 42632887
   },
   {
    "puesto": 70,
@@ -329,7 +321,7 @@
    "nombre": "Pump.fun",
    "simbolo": "PUMPUSDT",
    "fuente": "binance",
-   "volumen_30d": 97231418
+   "volumen_30d": 95512643
   },
   {
    "puesto": 71,
@@ -337,23 +329,23 @@
    "nombre": "Mantle",
    "simbolo": "MNT-USDT",
    "fuente": "bingx",
-   "volumen_30d": 60790493
+   "volumen_30d": 60650078
   },
   {
-   "puesto": 73,
+   "puesto": 72,
    "ticker": "WLD",
    "nombre": "Worldcoin",
    "simbolo": "WLDUSDT",
    "fuente": "binance",
-   "volumen_30d": 113220580
+   "volumen_30d": 111660702
   },
   {
-   "puesto": 75,
+   "puesto": 74,
    "ticker": "ETC",
    "nombre": "Ethereum Classic",
    "simbolo": "ETCUSDT",
    "fuente": "binance",
-   "volumen_30d": 22279054
+   "volumen_30d": 21957514
   },
   {
    "puesto": 78,
@@ -361,31 +353,31 @@
    "nombre": "Arbitrum",
    "simbolo": "ARBUSDT",
    "fuente": "binance",
-   "volumen_30d": 97856444
+   "volumen_30d": 96141425
   },
   {
    "puesto": 79,
-   "ticker": "KAS",
-   "nombre": "Kaspa",
-   "simbolo": "KASUSDT",
-   "fuente": "bitget",
-   "volumen_30d": 10574081
-  },
-  {
-   "puesto": 80,
-   "ticker": "NIGHT",
-   "nombre": "Midnight",
-   "simbolo": "NIGHTUSDT",
-   "fuente": "binance",
-   "volumen_30d": 26411121
-  },
-  {
-   "puesto": 81,
    "ticker": "POL",
    "nombre": "POL (ex-MATIC)",
    "simbolo": "POLUSDT",
    "fuente": "binance",
-   "volumen_30d": 43611316
+   "volumen_30d": 43752000
+  },
+  {
+   "puesto": 80,
+   "ticker": "KAS",
+   "nombre": "Kaspa",
+   "simbolo": "KASUSDT",
+   "fuente": "bitget",
+   "volumen_30d": 10405411
+  },
+  {
+   "puesto": 81,
+   "ticker": "NIGHT",
+   "nombre": "Midnight",
+   "simbolo": "NIGHTUSDT",
+   "fuente": "binance",
+   "volumen_30d": 25592255
   },
   {
    "puesto": 82,
@@ -393,23 +385,23 @@
    "nombre": "Jupiter",
    "simbolo": "JUPUSDT",
    "fuente": "binance",
-   "volumen_30d": 53295619
+   "volumen_30d": 53219801
   },
   {
-   "puesto": 85,
-   "ticker": "RENDER",
-   "nombre": "Render",
-   "simbolo": "RENDERUSDT",
-   "fuente": "binance",
-   "volumen_30d": 31907063
-  },
-  {
-   "puesto": 86,
+   "puesto": 83,
    "ticker": "PEARL",
    "nombre": "Pearl",
    "simbolo": "PEARL-USDT",
    "fuente": "bingx",
-   "volumen_30d": 24386782
+   "volumen_30d": 24439692
+  },
+  {
+   "puesto": 87,
+   "ticker": "RENDER",
+   "nombre": "Render",
+   "simbolo": "RENDERUSDT",
+   "fuente": "binance",
+   "volumen_30d": 31624742
   },
   {
    "puesto": 88,
@@ -417,23 +409,23 @@
    "nombre": "Cosmos Hub",
    "simbolo": "ATOMUSDT",
    "fuente": "binance",
-   "volumen_30d": 31942825
+   "volumen_30d": 31947938
   },
   {
-   "puesto": 93,
+   "puesto": 94,
    "ticker": "INJ",
    "nombre": "Injective",
    "simbolo": "INJUSDT",
    "fuente": "binance",
-   "volumen_30d": 97623514
+   "volumen_30d": 95947587
   },
   {
-   "puesto": 95,
+   "puesto": 97,
    "ticker": "LIT",
    "nombre": "Lighter",
    "simbolo": "LITUSDT",
    "fuente": "bitget",
-   "volumen_30d": 55962543
+   "volumen_30d": 54896727
   },
   {
    "puesto": 99,
@@ -441,7 +433,7 @@
    "nombre": "PancakeSwap",
    "simbolo": "CAKEUSDT",
    "fuente": "binance",
-   "volumen_30d": 37987680
+   "volumen_30d": 38261380
   },
   {
    "puesto": 100,
@@ -449,7 +441,7 @@
    "nombre": "LayerZero",
    "simbolo": "ZROUSDT",
    "fuente": "binance",
-   "volumen_30d": 62591014
+   "volumen_30d": 61468723
   },
   {
    "puesto": 102,
@@ -457,23 +449,23 @@
    "nombre": "Stacks",
    "simbolo": "STXUSDT",
    "fuente": "binance",
-   "volumen_30d": 13087726
+   "volumen_30d": 12901026
   },
   {
-   "puesto": 103,
+   "puesto": 104,
    "ticker": "DASH",
    "nombre": "Dash",
    "simbolo": "DASHUSDT",
    "fuente": "binance",
-   "volumen_30d": 37373563
+   "volumen_30d": 36634539
   },
   {
    "puesto": 105,
-   "ticker": "STRK",
-   "nombre": "Starknet",
-   "simbolo": "STRKUSDT",
+   "ticker": "BTT",
+   "nombre": "BitTorrent",
+   "simbolo": "BTTCUSDT",
    "fuente": "binance",
-   "volumen_30d": 124974365
+   "volumen_30d": 18608095
   },
   {
    "puesto": 106,
@@ -481,7 +473,7 @@
    "nombre": "Ether.fi",
    "simbolo": "ETHFIUSDT",
    "fuente": "binance",
-   "volumen_30d": 27749689
+   "volumen_30d": 27224165
   },
   {
    "puesto": 107,
@@ -489,7 +481,7 @@
    "nombre": "VeChain",
    "simbolo": "VETUSDT",
    "fuente": "binance",
-   "volumen_30d": 6418030
+   "volumen_30d": 6248170
   },
   {
    "puesto": 108,
@@ -497,143 +489,143 @@
    "nombre": "Filecoin",
    "simbolo": "FILUSDT",
    "fuente": "binance",
-   "volumen_30d": 64807897
+   "volumen_30d": 64503865
   },
   {
    "puesto": 109,
-   "ticker": "BTT",
-   "nombre": "BitTorrent",
-   "simbolo": "BTTCUSDT",
-   "fuente": "binance",
-   "volumen_30d": 19409545
-  },
-  {
-   "puesto": 110,
    "ticker": "PYTH",
    "nombre": "Pyth Network",
    "simbolo": "PYTHUSDT",
    "fuente": "binance",
-   "volumen_30d": 20691275
+   "volumen_30d": 19949311
   },
   {
-   "puesto": 114,
+   "puesto": 112,
+   "ticker": "STRK",
+   "nombre": "Starknet",
+   "simbolo": "STRKUSDT",
+   "fuente": "binance",
+   "volumen_30d": 127148176
+  },
+  {
+   "puesto": 115,
    "ticker": "RAY",
    "nombre": "Raydium",
    "simbolo": "RAYUSDT",
    "fuente": "binance",
-   "volumen_30d": 21690697
+   "volumen_30d": 21460102
   },
   {
-   "puesto": 115,
+   "puesto": 116,
    "ticker": "APT",
    "nombre": "Aptos",
    "simbolo": "APTUSDT",
    "fuente": "binance",
-   "volumen_30d": 32080451
+   "volumen_30d": 31840320
   },
   {
-   "puesto": 118,
+   "puesto": 117,
    "ticker": "BSV",
    "nombre": "Bitcoin SV",
    "simbolo": "BSVUSDT",
    "fuente": "bitget",
-   "volumen_30d": 5567449
+   "volumen_30d": 5494223
   },
   {
    "puesto": 119,
-   "ticker": "STABLE",
-   "nombre": "​​Stable",
-   "simbolo": "STABLEUSDT",
-   "fuente": "bitget",
-   "volumen_30d": 9902505
-  },
-  {
-   "puesto": 120,
-   "ticker": "KITE",
-   "nombre": "Kite",
-   "simbolo": "KITEUSDT",
-   "fuente": "binance",
-   "volumen_30d": 13274044
-  },
-  {
-   "puesto": 123,
    "ticker": "AERO",
    "nombre": "Aero",
    "simbolo": "AEROUSDT",
    "fuente": "binance",
-   "volumen_30d": 24552488
+   "volumen_30d": 24780867
   },
   {
-   "puesto": 127,
+   "puesto": 122,
+   "ticker": "STABLE",
+   "nombre": "​​Stable",
+   "simbolo": "STABLEUSDT",
+   "fuente": "bitget",
+   "volumen_30d": 9793983
+  },
+  {
+   "puesto": 124,
    "ticker": "SUN",
    "nombre": "Sun Token",
    "simbolo": "SUNUSDT",
    "fuente": "binance",
-   "volumen_30d": 11558779
+   "volumen_30d": 11649824
   },
   {
-   "puesto": 129,
-   "ticker": "TIA",
-   "nombre": "Celestia",
-   "simbolo": "TIAUSDT",
-   "fuente": "binance",
-   "volumen_30d": 33675353
-  },
-  {
-   "puesto": 131,
-   "ticker": "TRUMP",
-   "nombre": "Official Trump",
-   "simbolo": "TRUMPUSDT",
-   "fuente": "binance",
-   "volumen_30d": 116696372
-  },
-  {
-   "puesto": 132,
-   "ticker": "SPX",
-   "nombre": "SPX6900",
-   "simbolo": "SPXUSDT",
-   "fuente": "bitget",
-   "volumen_30d": 5400554
-  },
-  {
-   "puesto": 134,
+   "puesto": 125,
    "ticker": "GRASS",
    "nombre": "Grass",
    "simbolo": "GRASSUSDT",
    "fuente": "bitget",
-   "volumen_30d": 18483419
+   "volumen_30d": 18269352
   },
   {
-   "puesto": 139,
-   "ticker": "XTZ",
-   "nombre": "Tezos",
-   "simbolo": "XTZUSDT",
+   "puesto": 127,
+   "ticker": "TRUMP",
+   "nombre": "Official Trump",
+   "simbolo": "TRUMPUSDT",
    "fuente": "binance",
-   "volumen_30d": 5023762
+   "volumen_30d": 115884328
   },
   {
-   "puesto": 140,
+   "puesto": 128,
+   "ticker": "TIA",
+   "nombre": "Celestia",
+   "simbolo": "TIAUSDT",
+   "fuente": "binance",
+   "volumen_30d": 33885804
+  },
+  {
+   "puesto": 130,
+   "ticker": "SPX",
+   "nombre": "SPX6900",
+   "simbolo": "SPXUSDT",
+   "fuente": "bitget",
+   "volumen_30d": 5258373
+  },
+  {
+   "puesto": 134,
    "ticker": "LUNC",
    "nombre": "Terra Luna Classic",
    "simbolo": "LUNCUSDT",
    "fuente": "binance",
-   "volumen_30d": 12562021
+   "volumen_30d": 12532560
   },
   {
-   "puesto": 141,
+   "puesto": 139,
    "ticker": "PENGU",
    "nombre": "Pudgy Penguins",
    "simbolo": "PENGUUSDT",
    "fuente": "binance",
-   "volumen_30d": 61913520
+   "volumen_30d": 60364775
   },
   {
-   "puesto": 143,
+   "puesto": 140,
    "ticker": "CRV",
    "nombre": "Curve DAO",
    "simbolo": "CRVUSDT",
    "fuente": "binance",
-   "volumen_30d": 37190030
+   "volumen_30d": 37121422
+  },
+  {
+   "puesto": 141,
+   "ticker": "BEAM",
+   "nombre": "Beam",
+   "simbolo": "BEAMUSDT",
+   "fuente": "bitget",
+   "volumen_30d": 7828207
+  },
+  {
+   "puesto": 142,
+   "ticker": "CAP",
+   "nombre": "Cap",
+   "simbolo": "CAPUSDT",
+   "fuente": "bitget",
+   "volumen_30d": 11054221
   },
   {
    "puesto": 144,
@@ -641,47 +633,47 @@
    "nombre": "Artificial Superintelligence Alliance",
    "simbolo": "FETUSDT",
    "fuente": "binance",
-   "volumen_30d": 63352953
+   "volumen_30d": 62974269
   },
   {
-   "puesto": 146,
-   "ticker": "BEAM",
-   "nombre": "Beam",
-   "simbolo": "BEAMUSDT",
-   "fuente": "bitget",
-   "volumen_30d": 8009472
-  },
-  {
-   "puesto": 147,
+   "puesto": 145,
    "ticker": "SEI",
    "nombre": "Sei",
    "simbolo": "SEIUSDT",
    "fuente": "binance",
-   "volumen_30d": 28400725
+   "volumen_30d": 28339008
   },
   {
-   "puesto": 148,
+   "puesto": 147,
    "ticker": "NVDAB",
    "nombre": "NVIDIA (bStocks Tokenized Stock)",
    "simbolo": "NVDABUSDT",
    "fuente": "binance",
-   "volumen_30d": 98365216
+   "volumen_30d": 96989042
   },
   {
-   "puesto": 153,
+   "puesto": 148,
+   "ticker": "SENT",
+   "nombre": "Sentient",
+   "simbolo": "SENTUSDT",
+   "fuente": "binance",
+   "volumen_30d": 15060933
+  },
+  {
+   "puesto": 152,
    "ticker": "WLFI",
    "nombre": "World Liberty Financial",
    "simbolo": "WLFIUSDT",
    "fuente": "binance",
-   "volumen_30d": 75938142
+   "volumen_30d": 75866142
   },
   {
    "puesto": 154,
-   "ticker": "MON",
-   "nombre": "Monad",
-   "simbolo": "MONUSDT",
+   "ticker": "KITE",
+   "nombre": "Kite",
+   "simbolo": "KITEUSDT",
    "fuente": "binance",
-   "volumen_30d": 29387617
+   "volumen_30d": 14879751
   },
   {
    "puesto": 155,
@@ -689,95 +681,79 @@
    "nombre": "Virtuals Protocol",
    "simbolo": "VIRTUALUSDT",
    "fuente": "binance",
-   "volumen_30d": 22320522
+   "volumen_30d": 21620482
   },
   {
-   "puesto": 156,
-   "ticker": "SENT",
-   "nombre": "Sentient",
-   "simbolo": "SENTUSDT",
-   "fuente": "binance",
-   "volumen_30d": 14948665
-  },
-  {
-   "puesto": 158,
-   "ticker": "FF",
-   "nombre": "Falcon Finance",
-   "simbolo": "FFUSDT",
-   "fuente": "binance",
-   "volumen_30d": 10910037
-  },
-  {
-   "puesto": 161,
+   "puesto": 157,
    "ticker": "BONK",
    "nombre": "Bonk",
    "simbolo": "BONKUSDT",
    "fuente": "binance",
-   "volumen_30d": 23598155
+   "volumen_30d": 23328562
   },
   {
-   "puesto": 162,
+   "puesto": 160,
+   "ticker": "FF",
+   "nombre": "Falcon Finance",
+   "simbolo": "FFUSDT",
+   "fuente": "binance",
+   "volumen_30d": 11244822
+  },
+  {
+   "puesto": 161,
    "ticker": "PENDLE",
    "nombre": "Pendle",
    "simbolo": "PENDLEUSDT",
    "fuente": "binance",
-   "volumen_30d": 39809154
+   "volumen_30d": 40044598
   },
   {
-   "puesto": 164,
+   "puesto": 163,
+   "ticker": "MON",
+   "nombre": "Monad",
+   "simbolo": "MONUSDT",
+   "fuente": "binance",
+   "volumen_30d": 30007279
+  },
+  {
+   "puesto": 166,
    "ticker": "GRT",
    "nombre": "The Graph",
    "simbolo": "GRTUSDT",
    "fuente": "binance",
-   "volumen_30d": 7382442
+   "volumen_30d": 7233174
   },
   {
-   "puesto": 165,
-   "ticker": "CAP",
-   "nombre": "Cap",
-   "simbolo": "CAPUSDT",
-   "fuente": "bitget",
-   "volumen_30d": 9968497
-  },
-  {
-   "puesto": 166,
+   "puesto": 168,
    "ticker": "LDO",
    "nombre": "Lido DAO",
    "simbolo": "LDOUSDT",
    "fuente": "binance",
-   "volumen_30d": 18296494
+   "volumen_30d": 18174245
   },
   {
-   "puesto": 175,
-   "ticker": "RUNE",
-   "nombre": "THORChain",
-   "simbolo": "RUNEUSDT",
-   "fuente": "binance",
-   "volumen_30d": 147204465
-  },
-  {
-   "puesto": 177,
+   "puesto": 169,
    "ticker": "SOON",
    "nombre": "SOON",
    "simbolo": "SOONUSDT",
    "fuente": "bitget",
-   "volumen_30d": 6799111
+   "volumen_30d": 6723558
   },
   {
-   "puesto": 178,
+   "puesto": 174,
+   "ticker": "RUNE",
+   "nombre": "THORChain",
+   "simbolo": "RUNEUSDT",
+   "fuente": "binance",
+   "volumen_30d": 143568813
+  },
+  {
+   "puesto": 179,
    "ticker": "OP",
    "nombre": "Optimism",
    "simbolo": "OPUSDT",
    "fuente": "binance",
-   "volumen_30d": 34113603
-  },
-  {
-   "puesto": 179,
-   "ticker": "JASMY",
-   "nombre": "JasmyCoin",
-   "simbolo": "JASMYUSDT",
-   "fuente": "binance",
-   "volumen_30d": 7848948
+   "volumen_30d": 33866684
   },
   {
    "puesto": 181,
@@ -785,69 +761,99 @@
    "nombre": "FLOKI",
    "simbolo": "FLOKIUSDT",
    "fuente": "binance",
-   "volumen_30d": 11596007
+   "volumen_30d": 11485481
   },
   {
-   "puesto": 187,
-   "ticker": "AR",
-   "nombre": "Arweave",
-   "simbolo": "ARUSDT",
+   "puesto": 182,
+   "ticker": "JASMY",
+   "nombre": "JasmyCoin",
+   "simbolo": "JASMYUSDT",
    "fuente": "binance",
-   "volumen_30d": 8788789
+   "volumen_30d": 7756532
   },
   {
-   "puesto": 189,
+   "puesto": 191,
    "ticker": "SPCXB",
    "nombre": "SpaceX (bStocks Tokenized Stock)",
    "simbolo": "SPCXBUSDT",
    "fuente": "binance",
-   "volumen_30d": 55062139
+   "volumen_30d": 51152218
   },
   {
-   "puesto": 196,
+   "puesto": 192,
+   "ticker": "AR",
+   "nombre": "Arweave",
+   "simbolo": "ARUSDT",
+   "fuente": "binance",
+   "volumen_30d": 8670618
+  },
+  {
+   "puesto": 194,
+   "ticker": "XPL",
+   "nombre": "Plasma",
+   "simbolo": "XPLUSDT",
+   "fuente": "binance",
+   "volumen_30d": 33706331
+  },
+  {
+   "puesto": 195,
+   "ticker": "PREDICT",
+   "nombre": "Predict.fun",
+   "simbolo": "PREDICTUSDT",
+   "fuente": "binance",
+   "volumen_30d": 128524239
+  },
+  {
+   "puesto": 198,
    "ticker": "IOTA",
    "nombre": "IOTA",
    "simbolo": "IOTAUSDT",
    "fuente": "binance",
-   "volumen_30d": 5348688
+   "volumen_30d": 5382002
   }
  ],
  "fuera": [
   {
-   "puesto": 53,
+   "puesto": 27,
+   "ticker": "BTW",
+   "nombre": "Bitway",
+   "motivo": "precio no coincide en bingx (¿otro token con el mismo ticker?)"
+  },
+  {
+   "puesto": 55,
    "ticker": "RAIN",
    "nombre": "Rain",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 56,
+   "puesto": 57,
    "ticker": "M",
    "nombre": "MemeCore",
    "motivo": "volumen promedio 30 días de 1.8 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 87,
+   "puesto": 84,
    "ticker": "PI",
    "nombre": "Pi Network",
    "motivo": "volumen promedio 30 días de 4.7 M USD (mínimo 5 M)"
   },
   {
    "puesto": 89,
+   "ticker": "NEXO",
+   "nombre": "NEXO",
+   "motivo": "volumen promedio 30 días de 4.7 M USD (mínimo 5 M)"
+  },
+  {
+   "puesto": 90,
    "ticker": "BDX",
    "nombre": "Beldex",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 91,
-   "ticker": "NEXO",
-   "nombre": "NEXO",
-   "motivo": "volumen promedio 30 días de 4.9 M USD (mínimo 5 M)"
-  },
-  {
-   "puesto": 94,
+   "puesto": 96,
    "ticker": "币安人生",
    "nombre": "币安人生 (BinanceLife)",
-   "motivo": "volumen promedio 30 días de 4.2 M USD (mínimo 5 M)"
+   "motivo": "volumen promedio 30 días de 4.3 M USD (mínimo 5 M)"
   },
   {
    "puesto": 98,
@@ -856,244 +862,244 @@
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 104,
+   "puesto": 103,
    "ticker": "FLR",
    "nombre": "Flare",
-   "motivo": "volumen promedio 30 días de 3.4 M USD (mínimo 5 M)"
-  },
-  {
-   "puesto": 112,
-   "ticker": "SC",
-   "nombre": "Super Cat",
-   "motivo": "precio no coincide en binance (¿otro token con el mismo ticker?)"
+   "motivo": "volumen promedio 30 días de 3.3 M USD (mínimo 5 M)"
   },
   {
    "puesto": 113,
-   "ticker": "DRV",
-   "nombre": "Derive",
-   "motivo": "no está en Binance spot, Bitget ni BingX"
-  },
-  {
-   "puesto": 116,
    "ticker": "APEPE",
    "nombre": "Ape and Pepe",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 121,
+   "puesto": 114,
+   "ticker": "DRV",
+   "nombre": "Derive",
+   "motivo": "no está en Binance spot, Bitget ni BingX"
+  },
+  {
+   "puesto": 118,
    "ticker": "SAFO",
    "nombre": "Spiko Amundi Overnight Swap Fund",
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 126,
+   "puesto": 123,
    "ticker": "ONYC",
    "nombre": "OnRe Tokenized Reinsurance",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 128,
-   "ticker": "REUSD",
-   "nombre": "Re Protocol reUSD",
-   "motivo": "no está en Binance spot, Bitget ni BingX"
-  },
-  {
-   "puesto": 130,
+   "puesto": 126,
    "ticker": "MGLO",
    "nombre": "Midas Fasanara Global Open",
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 133,
+   "puesto": 129,
    "ticker": "PC0000031",
    "nombre": "Tradable NA Rent Financing Platform SSTN",
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 135,
+   "puesto": 131,
    "ticker": "OHM",
    "nombre": "Olympus",
    "motivo": "volumen promedio 30 días de 0.3 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 137,
+   "puesto": 133,
    "ticker": "USAT",
    "nombre": "USAT",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 138,
-   "ticker": "UB",
-   "nombre": "Unibase",
-   "motivo": "volumen promedio 30 días de 4.5 M USD (mínimo 5 M)"
-  },
-  {
-   "puesto": 142,
+   "puesto": 135,
    "ticker": "BTSE",
    "nombre": "BTSE Token",
    "motivo": "volumen promedio 30 días de 0.4 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 145,
+   "puesto": 136,
+   "ticker": "XTZ",
+   "nombre": "Tezos",
+   "motivo": "volumen promedio 30 días de 5.0 M USD (mínimo 5 M)"
+  },
+  {
+   "puesto": 138,
    "ticker": "OZO",
    "nombre": "Ozone Chain",
    "motivo": "volumen promedio 30 días de 0.4 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 149,
+   "puesto": 143,
+   "ticker": "REUSD",
+   "nombre": "Re Protocol reUSD",
+   "motivo": "no está en Binance spot, Bitget ni BingX"
+  },
+  {
+   "puesto": 146,
    "ticker": "GNO",
    "nombre": "Gnosis",
    "motivo": "volumen promedio 30 días de 0.8 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 150,
+   "puesto": 149,
    "ticker": "USX",
    "nombre": "USX",
    "motivo": "volumen promedio 30 días de 0.2 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 151,
+   "puesto": 150,
    "ticker": "EURCV",
    "nombre": "EUR CoinVertible",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 152,
+   "puesto": 151,
    "ticker": "USTBL",
    "nombre": "Spiko US T-Bills Money Market Fund",
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 157,
-   "ticker": "DCR",
-   "nombre": "Decred",
-   "motivo": "volumen promedio 30 días de 0.8 M USD (mínimo 5 M)"
+   "puesto": 153,
+   "ticker": "UB",
+   "nombre": "Unibase",
+   "motivo": "volumen promedio 30 días de 4.7 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 159,
+   "puesto": 156,
+   "ticker": "DCR",
+   "nombre": "Decred",
+   "motivo": "volumen promedio 30 días de 0.7 M USD (mínimo 5 M)"
+  },
+  {
+   "puesto": 158,
    "ticker": "NOPAL",
    "nombre": "Nest BlackOpal LiquidStone II Vault",
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 160,
+   "puesto": 159,
    "ticker": "NFT",
    "nombre": "AINFT",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 163,
+   "puesto": 162,
    "ticker": "PC0000033",
    "nombre": "Tradable APAC Diversified Finance Provider SSTN",
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 167,
+   "puesto": 164,
    "ticker": "KAG",
    "nombre": "Kinesis Silver",
    "motivo": "volumen promedio 30 días de 0.4 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 168,
+   "puesto": 165,
    "ticker": "KOGE",
    "nombre": "KOGE",
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 169,
-   "ticker": "SHFL",
-   "nombre": "Shuffle",
-   "motivo": "volumen promedio 30 días de 0.6 M USD (mínimo 5 M)"
-  },
-  {
-   "puesto": 170,
+   "puesto": 167,
    "ticker": "BP",
    "nombre": "Backpack",
    "motivo": "precio no coincide en bitget (¿otro token con el mismo ticker?)"
   },
   {
-   "puesto": 171,
+   "puesto": 170,
    "ticker": "KAIA",
    "nombre": "Kaia",
-   "motivo": "volumen promedio 30 días de 4.4 M USD (mínimo 5 M)"
+   "motivo": "volumen promedio 30 días de 4.3 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 174,
+   "puesto": 172,
+   "ticker": "SHFL",
+   "nombre": "Shuffle",
+   "motivo": "volumen promedio 30 días de 0.6 M USD (mínimo 5 M)"
+  },
+  {
+   "puesto": 175,
+   "ticker": "CHFAU",
+   "nombre": "AllUnity CHF",
+   "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
+  },
+  {
+   "puesto": 176,
    "ticker": "CFX",
    "nombre": "Conflux",
    "motivo": "volumen promedio 30 días de 4.1 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 176,
+   "puesto": 177,
    "ticker": "GEOD",
    "nombre": "Geodnet",
    "motivo": "volumen promedio 30 días de 1.6 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 180,
-   "ticker": "CASH",
-   "nombre": "CASH",
-   "motivo": "volumen promedio 30 días de 2.2 M USD (mínimo 5 M)"
-  },
-  {
-   "puesto": 182,
-   "ticker": "GOMINING",
-   "nombre": "GoMining Token",
-   "motivo": "no está en Binance spot, Bitget ni BingX"
-  },
-  {
-   "puesto": 183,
+   "puesto": 178,
    "ticker": "VSN",
    "nombre": "Vision",
-   "motivo": "volumen promedio 30 días de 3.1 M USD (mínimo 5 M)"
+   "motivo": "volumen promedio 30 días de 3.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 184,
-   "ticker": "PC0000097",
-   "nombre": "Tradable LatAm Fintech SSTN",
-   "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
-  },
-  {
-   "puesto": 185,
-   "ticker": "MX",
-   "nombre": "MX",
-   "motivo": "volumen promedio 30 días de 5.0 M USD (mínimo 5 M)"
-  },
-  {
-   "puesto": 186,
+   "puesto": 180,
    "ticker": "ZBCN",
    "nombre": "Zebec Network",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 188,
+   "puesto": 183,
    "ticker": "QRL",
    "nombre": "Quantum Resistant Ledger",
-   "motivo": "volumen promedio 30 días de 0.3 M USD (mínimo 5 M)"
+   "motivo": "volumen promedio 30 días de 0.2 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 191,
-   "ticker": "JPYSC",
-   "nombre": "JPYSC",
+   "puesto": 184,
+   "ticker": "CASH",
+   "nombre": "CASH",
+   "motivo": "volumen promedio 30 días de 2.3 M USD (mínimo 5 M)"
+  },
+  {
+   "puesto": 185,
+   "ticker": "GOMINING",
+   "nombre": "GoMining Token",
+   "motivo": "no está en Binance spot, Bitget ni BingX"
+  },
+  {
+   "puesto": 186,
+   "ticker": "PC0000097",
+   "nombre": "Tradable LatAm Fintech SSTN",
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 192,
+   "puesto": 187,
+   "ticker": "MX",
+   "nombre": "MX",
+   "motivo": "volumen promedio 30 días de 4.9 M USD (mínimo 5 M)"
+  },
+  {
+   "puesto": 189,
    "ticker": "NVDAX",
    "nombre": "NVIDIA xStock",
    "motivo": "no está en Binance spot, Bitget ni BingX"
   },
   {
-   "puesto": 194,
-   "ticker": "Q",
-   "nombre": "Quack AI",
-   "motivo": "volumen promedio 30 días de 3.9 M USD (mínimo 5 M)"
+   "puesto": 193,
+   "ticker": "JPYSC",
+   "nombre": "JPYSC",
+   "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 195,
-   "ticker": "BORG",
-   "nombre": "SwissBorg",
-   "motivo": "volumen promedio 30 días de 0.2 M USD (mínimo 5 M)"
+   "puesto": 196,
+   "ticker": "Q",
+   "nombre": "Quack AI",
+   "motivo": "volumen promedio 30 días de 3.5 M USD (mínimo 5 M)"
   },
   {
    "puesto": 197,
@@ -1102,16 +1108,10 @@
    "motivo": "volumen promedio 30 días de 0.0 M USD (mínimo 5 M)"
   },
   {
-   "puesto": 198,
+   "puesto": 199,
    "ticker": "THETA",
    "nombre": "Theta Network",
    "motivo": "volumen promedio 30 días de 3.3 M USD (mínimo 5 M)"
-  },
-  {
-   "puesto": 199,
-   "ticker": "APYUSD",
-   "nombre": "apyUSD",
-   "motivo": "volumen promedio 30 días de 0.4 M USD (mínimo 5 M)"
   }
  ]
 }
