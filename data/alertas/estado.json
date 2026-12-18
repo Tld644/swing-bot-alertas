@@ -1136,7 +1136,9 @@
   "VIRTUALUSDT|div|bajista oculta|2026-11-30|formación": "2026-12-18 01:42",
   "LDOUSDT|div|bajista oculta|2026-11-30|formación": "2026-12-18 01:42",
   "RUNEUSDT|div|bajista oculta|2026-12-09|formación": "2026-12-18 01:42",
-  "ARUSDT|div|bajista oculta|2026-12-09|formación": "2026-12-18 01:42"
+  "ARUSDT|div|bajista oculta|2026-12-09|formación": "2026-12-18 01:42",
+  "BEAMUSDT|fib0.618|2026-12-05|": "2026-12-18 07:17",
+  "BEAMUSDT|ema100|2026-12-18|": "2026-12-18 07:17"
  },
  "abiertas": {
   "MINAUSDT|div|bajista regular|2026-09-22|formación": {
