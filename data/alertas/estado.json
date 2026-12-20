@@ -1164,7 +1164,8 @@
   "SUNUSDT|div|bajista oculta|2026-11-19|formación": "2026-12-20 02:15",
   "PENGUUSDT|div|bajista oculta|2026-11-30|formación": "2026-12-20 02:15",
   "SENTUSDT|div|bajista regular|2026-12-12|formación": "2026-12-20 02:15",
-  "GRTUSDT|div|bajista oculta|2026-12-09|formación": "2026-12-20 02:15"
+  "GRTUSDT|div|bajista oculta|2026-12-09|formación": "2026-12-20 02:15",
+  "PIEVERSEUSDT|fib0.618|2026-12-04|": "2026-12-20 08:17"
  },
  "abiertas": {
   "MINAUSDT|div|bajista regular|2026-09-22|formación": {
