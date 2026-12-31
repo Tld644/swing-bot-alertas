@@ -1200,7 +1200,8 @@
   "OPUSDT|div|bajista oculta|2026-12-24|formación": "2026-12-31 03:34",
   "ARUSDT|div|bajista oculta|2026-12-19|formación": "2026-12-31 03:34",
   "KMNOUSDT|div|bajista oculta|2026-12-09|formación": "2026-12-31 03:34",
-  "WIFUSDT|div|bajista oculta|2026-11-27|formación": "2026-12-31 03:34"
+  "WIFUSDT|div|bajista oculta|2026-11-27|formación": "2026-12-31 03:34",
+  "PIEVERSEUSDT|ema200_4h|2026-12-31 08|": "2026-12-31 11:30"
  },
  "abiertas": {
   "MINAUSDT|div|bajista regular|2026-09-22|formación": {
